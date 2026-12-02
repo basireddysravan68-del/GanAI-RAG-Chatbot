@@ -1,0 +1,16 @@
+# Python virtual environments
+venv/
+.venv/
+
+# API keys
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Generated vector database
+faiss_index/
+
+# Private/source PDF documents
+documents/*.pdf
